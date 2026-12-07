@@ -50,3 +50,17 @@ Parameters in `fmcw_params.m` fall into two categories:
 
 * **Tunable Parameters (`fc`, `B`, `Tchirp`, `c`, `targetTable`, `noiseStd`):** Affect numerical values and axis scaling only. After editing them, simply re-run `fmcw_radar_analysis.m`—**no rebuild** of the `.slx` model is required.
 * **Structural Parameters (`Fs`, `Nc`, and derived `Ns`):** Fix the internal buffer and FFT dimensions inside the Simulink `MATLAB Function` blocks. If you modify `Fs` or `Nc`, you **must re-run `build_fmcw_radar_model.m`** before running `fmcw_radar_analysis.m`.
+
+## same Results
+
+<img width="625" height="273" alt="Params" src="https://github.com/user-attachments/assets/d0677982-ae13-4709-95a6-2143500df14b" />
+<img width="620" height="215" alt="Module" src="https://github.com/user-attachments/assets/c02279e6-2681-4ea2-b56b-28ed07bc85ca" />
+<img width="731" height="451" alt="Analysis" src="https://github.com/user-attachments/assets/75ddcb37-0039-404f-af12-739a3edcde33" />
+<img width="1920" height="955" alt="FMCW Radar - Range-Doppler Processing Result" src="https://github.com/user-attachments/assets/b9233ef4-061e-46eb-9e31-42f760aede1f" />
+<img width="1314" height="794" alt="simulink" src="https://github.com/user-attachments/assets/7c8b123c-ae43-43f4-8033-91a11c211c27" />
+<img width="1920" height="955" alt="Tx" src="https://github.com/user-attachments/assets/877f305e-5a31-4964-b7eb-202c202b5f7c" />
+<img width="1904" height="931" alt="IF" src="https://github.com/user-attachments/assets/24277d94-3eff-466e-9695-8279aa89b4ae" />
+<img width="650" height="480" alt="Doppler (Velocity) Aliasing" src="https://github.com/user-attachments/assets/4a875ea6-8362-499e-9422-b235fc911aed" />
+<img width="650" height="480" alt="Effect of Chirp Duration on Velocity Accuracy" src="https://github.com/user-attachments/assets/5e37de14-7853-46bc-8854-128b7417fcdc" />
+<img width="650" height="480" alt="Effect of Chirp Bandwidth on Range Accuracy" src="https://github.com/user-attachments/assets/437f2451-2e4e-449a-bb52-3506f4cefcf9" />
+
