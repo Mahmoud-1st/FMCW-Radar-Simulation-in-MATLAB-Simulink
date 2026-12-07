@@ -53,9 +53,6 @@ Parameters in `fmcw_params.m` fall into two categories:
 
 ## same Results
 
-<img width="625" height="273" alt="Params" src="https://github.com/user-attachments/assets/d0677982-ae13-4709-95a6-2143500df14b" />
-<img width="620" height="215" alt="Module" src="https://github.com/user-attachments/assets/c02279e6-2681-4ea2-b56b-28ed07bc85ca" />
-<img width="731" height="451" alt="Analysis" src="https://github.com/user-attachments/assets/75ddcb37-0039-404f-af12-739a3edcde33" />
 <img width="1920" height="955" alt="FMCW Radar - Range-Doppler Processing Result" src="https://github.com/user-attachments/assets/b9233ef4-061e-46eb-9e31-42f760aede1f" />
 <img width="1314" height="794" alt="simulink" src="https://github.com/user-attachments/assets/7c8b123c-ae43-43f4-8033-91a11c211c27" />
 <img width="1920" height="955" alt="Tx" src="https://github.com/user-attachments/assets/877f305e-5a31-4964-b7eb-202c202b5f7c" />
